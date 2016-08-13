@@ -11,3 +11,7 @@ Hence the secondary focus of this project is to try to stick onto as much easy a
 1. The project is still ongoing and I will continue uploading the solutions for further weeks.
 
 2. The implementations may not be exactly on the approach as asked in the course exercises, since the main objective is to achieve the solution of the problem. However the solution to the problem will be the same.
+
+**Current status:**
+
+Completing Wk2 conversion
