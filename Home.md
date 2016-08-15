@@ -14,4 +14,4 @@ Hence the secondary focus of this project is to try to stick onto as much easy a
 
 **Current status:**
 
-To start with WK3 conversion
+Currently working on Wk3 first exercise
